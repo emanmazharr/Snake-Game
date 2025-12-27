@@ -29,4 +29,5 @@ A classic Snake game developed in **C++** with **console-based gameplay**, smoot
 5. Run the game:
 
    ./snake   # on Linux/Mac
+   
    snake.exe # on Windows
